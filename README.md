@@ -1,2 +1,2 @@
-# Code-Bate
+# Code-Beta
 Personal Finance Chatbot
