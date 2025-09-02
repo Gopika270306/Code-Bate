@@ -2,7 +2,7 @@
 
 public class PersonalFinanceChatbot {
 
-    // User profile class
+    
     static class UserProfile {
         String name;
         int age;
@@ -14,7 +14,7 @@ public class PersonalFinanceChatbot {
         String taxRegime;
     }
 
-    // Simple advisor methods
+    
     static class SavingsAdvisor {
         static String getAdvice(UserProfile user) {
             double emergencyFund = user.expenses * 6;
@@ -57,7 +57,7 @@ public class PersonalFinanceChatbot {
         static String estimate(UserProfile user) {
             double annual = user.income * 12;
             double tax = 0;
-            // Simple India old regime example
+            
             if (annual <= 250000) tax = 0;
             else if (annual <= 500000) tax = (annual - 250000) * 0.05;
             else if (annual <= 1000000) tax = 12500 + (annual - 500000) * 0.20;
@@ -84,11 +84,11 @@ public class PersonalFinanceChatbot {
         user.savings = sc.nextDouble();
         System.out.print("Debt (if any): ");
         user.debt = sc.nextDouble();
-        sc.nextLine(); // consume newline
+        sc.nextLine(); 
         System.out.print("Risk Tolerance (Low/Medium/High): ");
         user.riskTolerance = sc.nextLine();
 
-        // Menu loop
+        
         while (true) {
             System.out.println("\nChoose an option:");
             System.out.println("1. Savings Advice");
@@ -127,4 +127,5 @@ public class PersonalFinanceChatbot {
     }
 }
     
+
 
